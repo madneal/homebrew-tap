@@ -1,7 +1,7 @@
 class Privacyctl < Formula
   desc "Local macOS CLI tool for redacting sensitive fields in PDFs and images"
   homepage "https://github.com/madneal/privacyctl"
-  version "0.1.2"
+  version "0.1.3"
   license "Apache-2.0"
 
   depends_on :macos
@@ -9,10 +9,10 @@ class Privacyctl < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/madneal/privacyctl/releases/download/v#{version}/privacyctl_v#{version}_darwin_arm64.tar.gz"
-      sha256 "e8371cf21ee3197602a0e15f432e366f82136ee6ba6da271f403f14d4ffdec1d"
+      sha256 "60d570f13e79a29a785c3babb516803c69339ea25cd48f9380479120e897b9f9"
     else
       url "https://github.com/madneal/privacyctl/releases/download/v#{version}/privacyctl_v#{version}_darwin_amd64.tar.gz"
-      sha256 "10e059b084d0e88bf9b396d73d72b26b9a66615987f0fb5314c3cbaa25d87423"
+      sha256 "ddd15ecbb7adab5267553d2a6e2afa349590718de3efd020df1713aa8eb40c6b"
     end
   end
 
